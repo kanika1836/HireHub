@@ -1,2 +1,8 @@
-# HireHub
-This repository is a Job Portal web application built with modern frontend and backend tools.
+
+VITE_SUPABASE_URL=
+VITE_SUPABASE_ANON_KEY=
+VITE_CLERK_PUBLISHABLE_KEY=
+```
+=======
+# Job-Portal
+>>>>>>> origin/main
